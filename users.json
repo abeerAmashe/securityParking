@@ -1,0 +1,44 @@
+{
+    "azzam": {
+        "user_type": "Employee",
+        "phone_number": "0936705373",
+        "car_plate": "ABC123",
+        "password_hash": "96cae35ce8a9b0244178bf28e4966c2ce1b8385723a96a6b838858cdd6ca0a1e"
+    },
+    "abeer": {
+        "user_type": "Visitor",
+        "phone_number": "0936705373",
+        "car_plate": "ABC123",
+        "password_hash": "96cae35ce8a9b0244178bf28e4966c2ce1b8385723a96a6b838858cdd6ca0a1e"
+    },
+    "mama": {
+        "user_type": "Visitor",
+        "phone_number": "0936705373",
+        "car_plate": "ABC123",
+        "password_hash": "96cae35ce8a9b0244178bf28e4966c2ce1b8385723a96a6b838858cdd6ca0a1e"
+    },
+    "ko": {
+        "user_type": "Visitor",
+        "phone_number": "0936705373",
+        "car_plate": "ABC123",
+        "password_hash": "96cae35ce8a9b0244178bf28e4966c2ce1b8385723a96a6b838858cdd6ca0a1e"
+    },
+    "rtrt": {
+        "user_type": "Visitor",
+        "phone_number": "0936705373",
+        "car_plate": "ABC123",
+        "password_hash": "96cae35ce8a9b0244178bf28e4966c2ce1b8385723a96a6b838858cdd6ca0a1e"
+    },
+    "jkjk": {
+        "user_type": "Visitor",
+        "phone_number": "0936705373",
+        "car_plate": "AVC122",
+        "password_hash": "96cae35ce8a9b0244178bf28e4966c2ce1b8385723a96a6b838858cdd6ca0a1e"
+    },
+    "nkn": {
+        "user_type": "Employee",
+        "phone_number": "0936705373",
+        "car_plate": "KKK122",
+        "password_hash": "96cae35ce8a9b0244178bf28e4966c2ce1b8385723a96a6b838858cdd6ca0a1e"
+    }
+}
